@@ -1,0 +1,45 @@
+# Seção 1: Comandos do Assistente e Navegação
+1|urahara que horas são agora
+2|como tá o clima hoje em são paulo
+3|abre o navegador chrome
+4|fecha a janela atual
+5|abre o discord e vai para o canal geral
+6|iniciar um cronômetro de vinte minutos
+7|abre o visual studio code no projeto
+8|minimizar todas as janelas da tela
+9|qual é o status da bateria e da memória
+10|silêncio urahara entra no modo mudo
+
+# Seção 2: Música e Mídia (YouTube Music & YouTube)
+11|toca uma música relaxante para programar
+12|aumenta o volume em vinte por cento
+13|pausa a música por favor
+14|qual é o nome dessa música que tá tocando
+15|pula para a próxima faixa da playlist
+16|coloca essa música no modo aleatório
+17|mostra a letra dessa canção na tela
+18|procura no youtube um vídeo sobre inteligência artificial
+19|abaixa o volume que tá muito alto
+20|toca queen bohemian rhapsody no youtube music
+
+# Seção 3: Jogos e League of Legends (METAsrc & Builds)
+21|qual é a melhor build do yasuo no metasrc
+22|abre a página de runas para o lee sin na selva
+23|como jogar contra uma kai'sa no bot
+24|mostra os counters do aatrox no top
+25|abre o league of legends e entra na fila
+26|me mostra os itens míticos do master yi
+
+# Seção 4: Anime, Bleach e Persona
+27|kisuke urahara ative a sua bankai
+28|grite benihime e prepare o chapéu
+29|onde está a yoruichi nesse momento
+30|conte uma curiosidade sobre a sociedade das almas
+
+# Seção 5: Fala Espontânea, Números e Abreviações
+31|tô saindo agora mas volto daqui a pouco
+32|me lembra de tomar o remédio às nove horas
+33|cê viu o que aconteceu na reunião de ontem
+34|vamos dar uma olhada nas primeiras dez linhas do código
+35|tá tudo pronto pra gente começar a live
+36|isso tá muito rápido cara não deu nem tempo de piscar

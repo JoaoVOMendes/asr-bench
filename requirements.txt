@@ -1,0 +1,8 @@
+sherpa-onnx
+sounddevice
+soundfile
+numpy
+faster-whisper
+"av<14"
+jiwer
+huggingface_hub
